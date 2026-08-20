@@ -1,0 +1,3 @@
+[submodule "Quantum_GRU/Quantum_GRU/ETDataset"]
+	path = Quantum_GRU/Quantum_GRU/ETDataset
+	url = https://github.com/zhouhaoyi/ETDataset
