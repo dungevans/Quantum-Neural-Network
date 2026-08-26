@@ -18,7 +18,7 @@ import torch.nn as nn
 N_QUBITS = 5     
 N_LAYERS = 2     
 
-dev = qml.device("default.qubit", wires=N_QUBITS)
+dev = qml.device("lightning.gpu", wires=N_QUBITS)
 
 def data_encoding(x):
     """x: tensor 1D độ dài N_QUBITS (mỗi phần tử là một đặc trưng x_i)"""
@@ -31,7 +31,7 @@ def ansatz(theta):
 
 
 
-@qml.qnode(dev, interface="torch", diff_method="backprop")
+@qml.qnode(dev, interface="torch", diff_method="adjoint")
 def vqc_circuit(x, theta):
     data_encoding(x)      
     ansatz(theta)          
