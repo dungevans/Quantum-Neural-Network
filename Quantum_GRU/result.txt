@@ -1,0 +1,28 @@
+log_text = """
+Epoch   1/50 | Train Loss: 0.169069 | Val Loss: 0.014602 | Train MAE: 0.089650 | Val MAE: 0.089650 | Train RMSE: 0.120838 | Val RMSE: 0.120838 | Train R2: 0.827932 | Val R2: 0.827932
+Epoch   2/50 | Train Loss: 0.016017 | Val Loss: 0.010776 | Train MAE: 0.079275 | Val MAE: 0.079275 | Train RMSE: 0.103809 | Val RMSE: 0.103809 | Train R2: 0.873013 | Val R2: 0.873013
+Epoch   3/50 | Train Loss: 0.015111 | Val Loss: 0.005586 | Train MAE: 0.056218 | Val MAE: 0.056218 | Train RMSE: 0.074741 | Val RMSE: 0.074741 | Train R2: 0.934172 | Val R2: 0.934172
+Epoch   4/50 | Train Loss: 0.015020 | Val Loss: 0.005224 | Train MAE: 0.055963 | Val MAE: 0.055963 | Train RMSE: 0.072274 | Val RMSE: 0.072274 | Train R2: 0.938446 | Val R2: 0.938446
+Epoch   5/50 | Train Loss: 0.014773 | Val Loss: 0.005374 | Train MAE: 0.056406 | Val MAE: 0.056406 | Train RMSE: 0.073307 | Val RMSE: 0.073307 | Train R2: 0.936674 | Val R2: 0.936674
+Epoch   6/50 | Train Loss: 0.014893 | Val Loss: 0.006865 | Train MAE: 0.063781 | Val MAE: 0.063781 | Train RMSE: 0.082852 | Val RMSE: 0.082852 | Train R2: 0.919109 | Val R2: 0.919109
+Epoch   7/50 | Train Loss: 0.014851 | Val Loss: 0.005123 | Train MAE: 0.055727 | Val MAE: 0.055727 | Train RMSE: 0.071574 | Val RMSE: 0.071574 | Train R2: 0.939633 | Val R2: 0.939633
+Epoch   8/50 | Train Loss: 0.014692 | Val Loss: 0.008047 | Train MAE: 0.069229 | Val MAE: 0.069229 | Train RMSE: 0.089706 | Val RMSE: 0.089706 | Train R2: 0.905173 | Val R2: 0.905173
+Epoch   9/50 | Train Loss: 0.014640 | Val Loss: 0.004594 | Train MAE: 0.050997 | Val MAE: 0.050997 | Train RMSE: 0.067781 | Val RMSE: 0.067781 | Train R2: 0.945861 | Val R2: 0.945861
+Epoch  10/50 | Train Loss: 0.014544 | Val Loss: 0.005216 | Train MAE: 0.054452 | Val MAE: 0.054452 | Train RMSE: 0.072225 | Val RMSE: 0.072225 | Train R2: 0.938529 | Val R2: 0.938529
+Epoch  11/50 | Train Loss: 0.014672 | Val Loss: 0.005094 | Train MAE: 0.053547 | Val MAE: 0.053547 | Train RMSE: 0.071369 | Val RMSE: 0.071369 | Train R2: 0.939977 | Val R2: 0.939977
+Epoch  12/50 | Train Loss: 0.014503 | Val Loss: 0.007031 | Train MAE: 0.068131 | Val MAE: 0.068131 | Train RMSE: 0.083850 | Val RMSE: 0.083850 | Train R2: 0.917149 | Val R2: 0.917149
+Epoch  13/50 | Train Loss: 0.014545 | Val Loss: 0.004798 | Train MAE: 0.052397 | Val MAE: 0.052397 | Train RMSE: 0.069265 | Val RMSE: 0.069265 | Train R2: 0.943464 | Val R2: 0.943464
+Epoch  14/50 | Train Loss: 0.014505 | Val Loss: 0.007038 | Train MAE: 0.064033 | Val MAE: 0.064033 | Train RMSE: 0.083891 | Val RMSE: 0.083891 | Train R2: 0.917067 | Val R2: 0.917067
+Epoch  15/50 | Train Loss: 0.014461 | Val Loss: 0.006408 | Train MAE: 0.059806 | Val MAE: 0.059806 | Train RMSE: 0.080050 | Val RMSE: 0.080050 | Train R2: 0.924488 | Val R2: 0.924488
+Epoch  16/50 | Train Loss: 0.014490 | Val Loss: 0.005248 | Train MAE: 0.054124 | Val MAE: 0.054124 | Train RMSE: 0.072441 | Val RMSE: 0.072441 | Train R2: 0.938162 | Val R2: 0.938162
+Epoch  17/50 | Train Loss: 0.014321 | Val Loss: 0.004580 | Train MAE: 0.050002 | Val MAE: 0.050002 | Train RMSE: 0.067676 | Val RMSE: 0.067676 | Train R2: 0.946029 | Val R2: 0.946029
+Epoch  18/50 | Train Loss: 0.014285 | Val Loss: 0.007919 | Train MAE: 0.069807 | Val MAE: 0.069807 | Train RMSE: 0.088989 | Val RMSE: 0.088989 | Train R2: 0.906682 | Val R2: 0.906682
+Epoch  19/50 | Train Loss: 0.014201 | Val Loss: 0.004935 | Train MAE: 0.053739 | Val MAE: 0.053739 | Train RMSE: 0.070252 | Val RMSE: 0.070252 | Train R2: 0.941841 | Val R2: 0.941841
+Epoch  20/50 | Train Loss: 0.014079 | Val Loss: 0.005397 | Train MAE: 0.055080 | Val MAE: 0.055080 | Train RMSE: 0.073464 | Val RMSE: 0.073464 | Train R2: 0.936402 | Val R2: 0.936402
+Epoch  21/50 | Train Loss: 0.014086 | Val Loss: 0.005249 | Train MAE: 0.054849 | Val MAE: 0.054849 | Train RMSE: 0.072450 | Val RMSE: 0.072450 | Train R2: 0.938146 | Val R2: 0.938146
+Epoch  22/50 | Train Loss: 0.014071 | Val Loss: 0.008974 | Train MAE: 0.074582 | Val MAE: 0.074582 | Train RMSE: 0.094730 | Val RMSE: 0.094730 | Train R2: 0.894253 | Val R2: 0.894253
+Epoch  23/50 | Train Loss: 0.014100 | Val Loss: 0.004864 | Train MAE: 0.052080 | Val MAE: 0.052080 | Train RMSE: 0.069744 | Val RMSE: 0.069744 | Train R2: 0.942681 | Val R2: 0.942681
+Epoch  24/50 | Train Loss: 0.013989 | Val Loss: 0.009331 | Train MAE: 0.075818 | Val MAE: 0.075818 | Train RMSE: 0.096596 | Val RMSE: 0.096596 | Train R2: 0.890046 | Val R2: 0.890046
+Epoch  25/50 | Train Loss: 0.014116 | Val Loss: 0.006236 | Train MAE: 0.057989 | Val MAE: 0.057989 | Train RMSE: 0.078966 | Val RMSE: 0.078966 | Train R2: 0.926520 | Val R2: 0.926520
+Epoch  27/50 | Train Loss: 0.013985 | Val Loss: 0.006028 | Train MAE: 0.058129 | Val MAE: 0.058129 | Train RMSE: 0.077638 | Val RMSE: 0.077638 | Train R2: 0.928971 | Val R2: 0.928971
+"""

@@ -63,8 +63,9 @@ class QGRU(nn.Module):
     def __init__(self, input_dim: int, hidden_dim: int, output_dim: int,
                  n_qubits: int, n_layers: int = 2):
         super().__init__()
-        self.hidden_dim = hidden_dim
-
+        self.n_layers = n_layers
+        self.n_qubits = n_qubits
+        self.hidden_dim = hidden_dim  
         self.cell = QGRUCell(input_dim, hidden_dim, n_qubits, n_layers)
         self.fc_y = nn.Linear(hidden_dim, output_dim)
 
